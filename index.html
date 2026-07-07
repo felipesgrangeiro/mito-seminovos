@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="MIT Seminovos - encontre o seminovo ideal com procedencia, garantia e seguranca." />
+    <title>MIT Seminovos | Encontre o seminovo ideal</title>
+    <link rel="preload" as="image" href="public/homepage/mit-seminovos-hero.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Cabecalho principal">
+      <a class="brand" href="#inicio" aria-label="MIT Seminovos">
+        <span class="brand-main">MIT<span></span></span>
+        <span class="brand-sub">seminovos</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Navegacao principal">
+        <a href="#veiculos">Veiculos</a>
+        <a href="#comprar">Comprar</a>
+        <a href="#vender">Vender meu carro</a>
+        <a href="#lojas">Lojas</a>
+        <a href="#financiamento">Financiamento</a>
+        <a href="#institucional">Institucional</a>
+        <a href="#blog">Blog</a>
+      </nav>
+      <div class="header-actions">
+        <button aria-label="Favoritos" class="icon-button">♡</button>
+        <button aria-label="Minha conta" class="icon-button">♙</button>
+        <a href="#contato" class="contact-button">Fale conosco</a>
+      </div>
+      <button class="mobile-menu" aria-label="Abrir menu">☰</button>
+    </header>
+
+    <main id="inicio">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <h1 id="hero-title">Encontre o seminovo ideal <span>para voce.</span></h1>
+            <p>Procedencia certificada, garantia e a seguranca de quem tem mais de 50 anos de historia.</p>
+            <form class="search-box" aria-label="Busca de veiculos">
+              <label class="sr-only" for="search">Busque por marca, modelo ou palavra-chave</label>
+              <input id="search" type="search" placeholder="Busque por marca, modelo ou palavra-chave" />
+              <button type="submit" aria-label="Pesquisar">⌕</button>
+            </form>
+            <a class="advanced-search" href="#busca-avancada">Busca avancada</a>
+          </div>
+        </div>
+        <nav class="category-strip" aria-label="Categorias de veiculos">
+          <a href="#suv"><span>▱</span>SUV</a>
+          <a href="#sedan"><span>▱</span>Sedan</a>
+          <a href="#picapes"><span>▰</span>Picapes</a>
+          <a href="#hatch"><span>▱</span>Hatch</a>
+          <a href="#premium"><span>◇</span>Premium</a>
+          <a href="#eletricos"><span>ϟ</span>Eletricos e Hibridos</a>
+        </nav>
+      </section>
+
+      <section class="arrivals section-light" id="veiculos" aria-labelledby="arrivals-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Chegaram agora</p>
+            <h2 id="arrivals-title">Recem-chegados</h2>
+          </div>
+          <a class="outline-red" href="#todos">Ver todos os veiculos</a>
+        </div>
+        <button class="carousel-arrow left" aria-label="Anterior">‹</button>
+        <div class="vehicle-grid">
+          <article class="vehicle-card">
+            <div class="vehicle-image car-gray"><span>2025</span></div>
+            <div class="vehicle-body"><h3>Jeep Compass</h3><p>2.0 Limited 4x4</p><div class="meta"><span>Automatico</span><span>12.000 km</span></div><strong>R$ 159.900</strong><button aria-label="Favoritar Jeep Compass">♡</button></div>
+          </article>
+          <article class="vehicle-card">
+            <div class="vehicle-image car-white"><span>2024</span></div>
+            <div class="vehicle-body"><h3>Toyota Corolla Cross</h3><p>1.8 VVT-I Hybrid Premium</p><div class="meta"><span>Automatico</span><span>8.500 km</span></div><strong>R$ 139.900</strong><button aria-label="Favoritar Toyota Corolla Cross">♡</button></div>
+          </article>
+          <article class="vehicle-card">
+            <div class="vehicle-image car-black"><span>2023</span></div>
+            <div class="vehicle-body"><h3>Ford Ranger</h3><p>3.2 Limited 4x4</p><div class="meta"><span>Automatico</span><span>22.000 km</span></div><strong>R$ 189.900</strong><button aria-label="Favoritar Ford Ranger">♡</button></div>
+          </article>
+          <article class="vehicle-card">
+            <div class="vehicle-image car-red"><span>2024</span></div>
+            <div class="vehicle-body"><h3>Chevrolet Tracker</h3><p>1.2 Turbo Premier</p><div class="meta"><span>Automatico</span><span>9.000 km</span></div><strong>R$ 124.900</strong><button aria-label="Favoritar Chevrolet Tracker">♡</button></div>
+          </article>
+        </div>
+        <button class="carousel-arrow right" aria-label="Proximo">›</button>
+        <div class="dots" aria-hidden="true"><span class="active"></span><span></span><span></span><span></span></div>
+      </section>
+
+      <section class="category-showcase" aria-labelledby="category-title">
+        <div class="section-head dark">
+          <div><p>Encontre o seu</p><h2 id="category-title">por categoria</h2></div>
+          <a href="#categorias" class="outline-white">Ver todas as categorias</a>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="#suv"><span>SUV</span><small>Ver veiculos →</small></a>
+          <a class="category-card" href="#picapes"><span>Picapes</span><small>Ver veiculos →</small></a>
+          <a class="category-card" href="#sedan"><span>Sedan</span><small>Ver veiculos →</small></a>
+          <a class="category-card wide" href="#premium"><span>Premium</span><small>Ver veiculos →</small></a>
+          <a class="category-card wide" href="#eletricos"><span>Eletricos e Hibridos</span><small>Ver veiculos →</small></a>
+        </div>
+      </section>
+
+      <section class="trust section-light" aria-labelledby="trust-title">
+        <div class="trust-title"><p>Por que escolher</p><h2 id="trust-title">a Mito Seminovos?</h2></div>
+        <div class="trust-list">
+          <article><span>◇</span><h3>Garantia</h3><p>Ate 12 meses</p></article>
+          <article><span>⌘</span><h3>Revisados</h3><p>100% revisados</p></article>
+          <article><span>◎</span><h3>Procedencia</h3><p>Laudo cautelar aprovado</p></article>
+          <article><span>▤</span><h3>Financiamento</h3><p>As melhores condicoes</p></article>
+          <article><span>↔</span><h3>Avaliacao do usado</h3><p>Na troca, valorizamos</p></article>
+          <article><span>♧</span><h3>Atendimento</h3><p>Consultores especializados</p></article>
+        </div>
+      </section>
+
+      <section class="process section-light" id="comprar" aria-labelledby="process-title">
+        <div class="process-title"><p class="eyebrow">Comprar e simples</p><h2 id="process-title">Como funciona</h2></div>
+        <div class="steps">
+          <article class="step active"><span>⌕</span><h3>1. Escolha seu carro</h3><p>Navegue, compare e encontre o seminovo ideal para voce.</p></article>
+          <article class="step"><span>▣</span><h3>2. Simule e aprove</h3><p>Simule o financiamento e envie seus documentos.</p></article>
+          <article class="step"><span>☏</span><h3>3. Fale com um consultor</h3><p>Nossos especialistas vao te ajudar em tudo.</p></article>
+          <article class="step"><span>▱</span><h3>4. Retire seu carro</h3><p>Finalize e saia de carro novo com seguranca.</p></article>
+        </div>
+      </section>
+
+      <section class="valuation" id="vender" aria-labelledby="valuation-title">
+        <div><p>Descubra quanto</p><h2 id="valuation-title">vale o seu carro</h2><small>E rapido, gratuito e sem compromisso.</small></div>
+        <form class="plate-form"><label class="sr-only" for="plate">Digite a placa do seu veiculo</label><input id="plate" placeholder="Digite a placa do seu veiculo" /><button>Avaliar agora</button></form>
+      </section>
+
+      <section class="testimonials section-light" aria-labelledby="testimonials-title">
+        <h2 id="testimonials-title">Quem compra, recomenda</h2>
+        <button class="carousel-arrow left" aria-label="Anterior">‹</button>
+        <div class="testimonial-grid">
+          <article><button aria-label="Assistir depoimento de Rafael">▶</button><p>“Atendimento excelente e total transparencia. Recomendo!”</p><strong>Rafael A.</strong></article>
+          <article><button aria-label="Assistir depoimento de Juliana">▶</button><p>“Encontrei o carro que queria e o processo foi muito facil.”</p><strong>Juliana M.</strong></article>
+          <article><button aria-label="Assistir depoimento de Bruno">▶</button><p>“Veiculo impecavel e entrega mais rapida do que imaginei.”</p><strong>Bruno S.</strong></article>
+        </div>
+        <button class="carousel-arrow right" aria-label="Proximo">›</button>
+        <div class="dots" aria-hidden="true"><span></span><span></span><span class="active"></span><span></span></div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="lojas">
+      <div class="footer-top">
+        <div><p>Encontre uma</p><h2>loja perto de voce</h2><a href="#unidades" class="outline-white small">Ver unidades</a></div>
+        <article><div></div><h3>Matriz</h3><p>Av. Washington Soares, 605<br />Edson Queiroz, Fortaleza/CE</p><a href="#mapa">Ver no mapa</a></article>
+        <article><div></div><h3>Mito Eusebio</h3><p>Av. Eusebio de Queiroz, 2770<br />Eusebio/CE</p><a href="#mapa">Ver no mapa</a></article>
+        <article><div></div><h3>Mito Maracanau</h3><p>Av. Mystical Steinbruch, 6000<br />Maracanau/CE</p><a href="#mapa">Ver no mapa</a></article>
+      </div>
+      <div class="footer-bottom">
+        <div><a class="brand" href="#inicio"><span class="brand-main">MIT<span></span></span><span class="brand-sub">seminovos</span></a><p>© 2026 Mito Seminovos. Todos os direitos reservados.</p></div>
+        <nav><h3>Veiculos</h3><a>SUV</a><a>Sedan</a><a>Picapes</a><a>Hatch</a><a>Premium</a></nav>
+        <nav><h3>Institucional</h3><a>Quem somos</a><a>Nossas lojas</a><a>Trabalhe conosco</a><a>Politica de privacidade</a></nav>
+        <nav><h3>Servicos</h3><a>Financiamento</a><a>Consultoria</a><a>Seguro auto</a><a>Avaliacao do usado</a></nav>
+        <nav><h3>Ajuda</h3><a>Duvidas frequentes</a><a>Como comprar</a><a>Garantia</a><a>Contato</a></nav>
+      </div>
+    </footer>
+  </body>
+</html>

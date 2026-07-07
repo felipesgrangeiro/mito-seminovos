@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --mit-red: #df111c;
+  --mit-red-hover: #f01c27;
+  --mit-ink: #08090d;
+  --mit-black: #050607;
+  --mit-dark: #0b0d10;
+  --mit-muted: #5f646d;
+  --mit-soft: #f7f7f8;
+  --mit-line: #e7e8eb;
+  --mit-ease: cubic-bezier(.2,.8,.2,1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: white;
+  color: var(--mit-ink);
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  text-rendering: geometricPrecision;
+}
+
+::selection {
+  background: rgba(223, 17, 28, .24);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 1ms !important;
+  }
+}
